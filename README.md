@@ -76,6 +76,7 @@
 | [AgIS: An Agent Identity System for DNS-Backed Verification of AI and Software Agents](https://datatracker.ietf.org/doc/draft-ayoub-agis-agent-identity-system/) | draft-ayoub-agis-agent-identity-system | EPICORTEK Technologies Inc. | 2026-06 |
 | [OpenA2A Agent Identity Protocol (AIP)](https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/) | draft-fane-opena2a-aip | OpenA2A | 2026-07 |
 | [The Agent Identity Authority: A Multi-Stakeholder Governance Framework for the Agent Identity Registry System](https://datatracker.ietf.org/doc/draft-drake-agent-identity-governance/) | draft-drake-agent-identity-governance | 1id.com | 2026-09 |
+| [AGTP Agent Identity Document](https://datatracker.ietf.org/doc/draft-hood-agtp-identity-document/) | draft-hood-agtp-identity-document | Nomotic, Inc. | 2026-10 |
 
 #### Agent Registry and Discovery
 
@@ -115,8 +116,18 @@
 | [The 'agent' Uniform Resource Identifier (URI) Scheme and Cryptographic Attestation Protocol](https://datatracker.ietf.org/doc/draft-kanojia-creduent-agent-uri/) | draft-kanojia-creduent-agent-uri | IDevSec | 2026-09 |
 | [A Framework for Agent Discovery in DAWN](https://datatracker.ietf.org/doc/draft-zhang-dawn-agent-discovery-framework/) | draft-zhang-dawn-agent-discovery-framework | Pengcheng Laboratory | 2026-09 |
 | [Agent Registry Protocol](https://datatracker.ietf.org/doc/draft-sankarshan-agent-registry-protocol/) | draft-sankarshan-agent-registry-protocol | QBF Consulting LLP | 2026-09 |
+| [Federation Between Capability Indexes: Crawl, Reciprocal Identification and Admission](https://datatracker.ietf.org/doc/draft-artamokhov-dawn-index-federation/) | draft-artamokhov-dawn-index-federation | Independent | 2026-10 |
+| [A Discovery Document and Signed Catalogue for Capability Marketplaces](https://datatracker.ietf.org/doc/draft-artamokhov-dawn-marketplace-discovery/) | draft-artamokhov-dawn-marketplace-discovery | Independent | 2026-10 |
+| [Resource Discovery in Cooperating Domains](https://datatracker.ietf.org/doc/draft-cui-dawn-cooperating-discovery/) | draft-cui-dawn-cooperating-discovery | Tsinghua University | 2026-10 |
+| [Agent Resource Discovery (ARD): Initial Contact](https://datatracker.ietf.org/doc/draft-jimenez-dawn-ard-initial-contact/) | draft-jimenez-dawn-ard-initial-contact | Ericsson, Google | 2026-10 |
+| [Agent Resource Discovery (ARD) Architecture](https://datatracker.ietf.org/doc/draft-bu-dawn-ard-architecture/) | draft-bu-dawn-ard-architecture | Google, Ericsson | 2026-10 |
+| [DNS-Based Service Discovery for AI Gateways](https://datatracker.ietf.org/doc/draft-su-ai-gateway-discovery/) | draft-su-ai-gateway-discovery | Router-for-Me | 2026-10 |
+| [Discovery of LLM API Services in Local Networks](https://datatracker.ietf.org/doc/draft-cui-dawn-local-llm-api-discovery/) | draft-cui-dawn-local-llm-api-discovery | Tsinghua University  | 2026-11 |
+| [Dynamic Service Performance Considerations for AI Agent Selection](https://datatracker.ietf.org/doc/draft-zhu-agent-dynamic-service-selection/) | draft-zhu-agent-dynamic-service-selection | China Mobile | 2026-11 |
 | [Locality in Agent Discovery](https://datatracker.ietf.org/doc/draft-abboud-dawn-locality-gradient/) | draft-abboud-dawn-locality-gradient | Huawei  | 2026-11 |
 | [Considerations for Agent Gateway Integration within the DAWN Framework](https://datatracker.ietf.org/doc/draft-miao-dawn-agw-intergration-consideration/) | draft-miao-dawn-agw-intergration-consideration | ZTE Corporation  | 2026-11 |
+| [DNS for AI Discovery](https://datatracker.ietf.org/doc/draft-mozleywilliams-dawn-dnsaid/) | draft-mozleywilliams-dawn-dnsaid | Infoblox, Unaffiliated, Deutsche Telekom, Amazon, GoDaddy | 2026-11 |
+| [Generalizing the DAWN MDI for All Entity Types](https://datatracker.ietf.org/doc/draft-zhangb-dawn-entity-mdi/) | draft-zhangb-dawn-entity-mdi | Pengcheng Laboratory | 2026-11 |
 
 #### Protocol
 
@@ -164,6 +175,9 @@
 | [Offline Delivery and Reachability for Agent-to-Agent Messaging](https://datatracker.ietf.org/doc/draft-chapman-a2a-offline-delivery/) | draft-chapman-a2a-offline | Qwixl | 2026-08 |
 | [Agent Envelope Exchange (AEE): A Minimal JSON Envelope Format for Inter-Agent Communicationl](https://datatracker.ietf.org/doc/draft-cowles-aee/) | draft-cowles-aee | Quox Ltd | 2026-08 |
 | [Agent Infrastructure Control Protocol](https://datatracker.ietf.org/doc/draft-paxton-aicp/) | draft-paxton-aicp | Apollo Deploy | 2026-09 |
+| [AGTP Methods (AGTP Verbs): Method Vocabulary, Path Grammar, and Endpoints](https://datatracker.ietf.org/doc/draft-hood-agtp-methods/) | draft-hood-agtp-methods | Nomotic, Inc. | 2026-10 |
+| [Semantic Routing for AI Agent Communication](https://datatracker.ietf.org/doc/draft-hood-agtp-rcns/) | draft-hood-agtp-rcns | Nomotic, Inc. | 2026-10 |
+| [AGTP-RCNS: Runtime Contract Negotiation Substrate](https://datatracker.ietf.org/doc/draft-cui-semantic-routing-ai-agent-communication/) | draft-cui-semantic-routing-ai-agent-communication | Tsinghua University, Zhongguancun Laboratory | 2026-10 |
 | [The Agent Communication Protocol (ACP)](https://datatracker.ietf.org/doc/draft-liu-agentproto-acp/) | draft-liu-agentproto-acp | Alibaba | 2026-11 |
 
 #### Security
