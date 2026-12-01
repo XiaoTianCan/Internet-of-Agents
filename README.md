@@ -184,6 +184,7 @@
 | [Cross-Owner Agent Use Cases and Requirements: Spending, Delegation Depth, Ownership, Disclosure and Retention](https://datatracker.ietf.org/doc/draft-curtis-agentproto-cross-owner-usecases/) | draft-curtis-agentproto-cross-owner-usecases | Independent | 2026-11 |
   | [Personal Agent Protocol (Poppy) over the Agent Transfer Protocol](https://datatracker.ietf.org/draft-hood-agentproto-poppy-over-agtp/) | draft-hood-agentproto-poppy-over-agtp | Nomotic, Inc. | 2026-11 |
 | [Model Context Protocol over the Agent Transfer Protocol](https://datatracker.ietf.org/doc/draft-hood-agentproto-mcp-over-agtp/) | draft-hood-agentproto-mcp-over-agtp | Nomotic, Inc. | 2026-11 |
+| [OAuth 2.0 over the Agent Transfer Protocol](https://datatracker.ietf.org/doc/draft-hood-oauth-over-agtp/) | draft-hood-oauth-over-agtp | Nomotic, Inc. | 2026-11 |
 
 #### Security
 
