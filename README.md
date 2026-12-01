@@ -23,6 +23,8 @@
 | [Terminology for Networking Infrastructure in the Internet of Agents](https://datatracker.ietf.org/doc/draft-wang-dmsc-terminology-ioa-networking/) | draft-wang-dmsc-terminology-ioa-networking | Nokia, China Mobile | 2026-05 |
 | [Agent Gateway Scenario Analysis and Functional Requirements for Cross-Domain Multi-Agent Communication](https://datatracker.ietf.org/doc/draft-miao-agw-cross-domain-scenario-analysis/) | draft-miao-agw-cross-domain-scenario-analysis | ZTE | 2026-06 |
 | [Taxonomy for Agentic AI Use Cases](https://datatracker.ietf.org/doc/draft-scrm-aiproto-usecases/) | draft-scrm-aiproto-usecases | Deutsche Telekom, Nokia, Telefonica, Qualcomm Europe | 2026-06 |
+| [Agent Gateway Interconnection: Use Cases and Requirements](https://datatracker.ietf.org/doc/draft-wang-agent-gateway-interconnect-usecase-req/) | draft-wang-agent-gateway-interconnect-usecase-req | China Mobile | 2026-11 |
+| [Discovery of AI Agents for Communication Services: Use Case and Problem Statement](https://datatracker.ietf.org/doc/draft-jadoon-dawn-layered-agent-discovery/) | draft-jadoon-dawn-layered-agent-discovery | InterDigital Europe Ltd, Universidad Carlos III de Madrid | 2026-11 |
 
 #### Framework/Architecture
 
@@ -113,6 +115,8 @@
 | [The 'agent' Uniform Resource Identifier (URI) Scheme and Cryptographic Attestation Protocol](https://datatracker.ietf.org/doc/draft-kanojia-creduent-agent-uri/) | draft-kanojia-creduent-agent-uri | IDevSec | 2026-09 |
 | [A Framework for Agent Discovery in DAWN](https://datatracker.ietf.org/doc/draft-zhang-dawn-agent-discovery-framework/) | draft-zhang-dawn-agent-discovery-framework | Pengcheng Laboratory | 2026-09 |
 | [Agent Registry Protocol](https://datatracker.ietf.org/doc/draft-sankarshan-agent-registry-protocol/) | draft-sankarshan-agent-registry-protocol | QBF Consulting LLP | 2026-09 |
+| [Locality in Agent Discovery](https://datatracker.ietf.org/doc/draft-abboud-dawn-locality-gradient/) | draft-abboud-dawn-locality-gradient | Huawei  | 2026-11 |
+| [Considerations for Agent Gateway Integration within the DAWN Framework](https://datatracker.ietf.org/doc/draft-miao-dawn-agw-intergration-consideration/) | draft-miao-dawn-agw-intergration-consideration | ZTE Corporation  | 2026-11 |
 
 #### Protocol
 
@@ -160,6 +164,7 @@
 | [Offline Delivery and Reachability for Agent-to-Agent Messaging](https://datatracker.ietf.org/doc/draft-chapman-a2a-offline-delivery/) | draft-chapman-a2a-offline | Qwixl | 2026-08 |
 | [Agent Envelope Exchange (AEE): A Minimal JSON Envelope Format for Inter-Agent Communicationl](https://datatracker.ietf.org/doc/draft-cowles-aee/) | draft-cowles-aee | Quox Ltd | 2026-08 |
 | [Agent Infrastructure Control Protocol](https://datatracker.ietf.org/doc/draft-paxton-aicp/) | draft-paxton-aicp | Apollo Deploy | 2026-09 |
+| [The Agent Communication Protocol (ACP)](https://datatracker.ietf.org/doc/draft-liu-agentproto-acp/) | draft-liu-agentproto-acp | Alibaba | 2026-11 |
 
 #### Security
 
