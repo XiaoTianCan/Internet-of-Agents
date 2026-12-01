@@ -128,6 +128,7 @@
 | [Considerations for Agent Gateway Integration within the DAWN Framework](https://datatracker.ietf.org/doc/draft-miao-dawn-agw-intergration-consideration/) | draft-miao-dawn-agw-intergration-consideration | ZTE Corporation  | 2026-11 |
 | [DNS for AI Discovery](https://datatracker.ietf.org/doc/draft-mozleywilliams-dawn-dnsaid/) | draft-mozleywilliams-dawn-dnsaid | Infoblox, Unaffiliated, Deutsche Telekom, Amazon, GoDaddy | 2026-11 |
 | [Generalizing the DAWN MDI for All Entity Types](https://datatracker.ietf.org/doc/draft-zhangb-dawn-entity-mdi/) | draft-zhangb-dawn-entity-mdi | Pengcheng Laboratory | 2026-11 |
+| [DHCP and DHCPv6 Options for an AI Gateway URI](https://datatracker.ietf.org/doc/draft-spiriyath-dhc-ai-gateway-uri/) | draft-spiriyath-dhc-ai-gateway-uri | Nile Global, Inc. | 2026-11 |
 
 #### Protocol
 
@@ -176,9 +177,13 @@
 | [Agent Envelope Exchange (AEE): A Minimal JSON Envelope Format for Inter-Agent Communicationl](https://datatracker.ietf.org/doc/draft-cowles-aee/) | draft-cowles-aee | Quox Ltd | 2026-08 |
 | [Agent Infrastructure Control Protocol](https://datatracker.ietf.org/doc/draft-paxton-aicp/) | draft-paxton-aicp | Apollo Deploy | 2026-09 |
 | [AGTP Methods (AGTP Verbs): Method Vocabulary, Path Grammar, and Endpoints](https://datatracker.ietf.org/doc/draft-hood-agtp-methods/) | draft-hood-agtp-methods | Nomotic, Inc. | 2026-10 |
-| [Semantic Routing for AI Agent Communication](https://datatracker.ietf.org/doc/draft-hood-agtp-rcns/) | draft-hood-agtp-rcns | Nomotic, Inc. | 2026-10 |
-| [AGTP-RCNS: Runtime Contract Negotiation Substrate](https://datatracker.ietf.org/doc/draft-cui-semantic-routing-ai-agent-communication/) | draft-cui-semantic-routing-ai-agent-communication | Tsinghua University, Zhongguancun Laboratory | 2026-10 |
+| [AGTP-RCNS: Runtime Contract Negotiation Substrate](https://datatracker.ietf.org/doc/draft-hood-agtp-rcns/) | draft-hood-agtp-rcns | Nomotic, Inc. | 2026-10 |
+| [Semantic Routing for AI Agent Communication](https://datatracker.ietf.org/doc/draft-cui-semantic-routing-ai-agent-communication/) | draft-cui-semantic-routing-ai-agent-communication | Tsinghua University, Zhongguancun Laboratory | 2026-10 |
 | [The Agent Communication Protocol (ACP)](https://datatracker.ietf.org/doc/draft-liu-agentproto-acp/) | draft-liu-agentproto-acp | Alibaba | 2026-11 |
+| [Research on service semantic identification and routing technology for Internet of agents](https://datatracker.ietf.org/doc/draft-wang-agent-semantic-routing/) | draft-wang-agent-semantic-routing | China Unicom | 2026-11 |
+| [Cross-Owner Agent Use Cases and Requirements: Spending, Delegation Depth, Ownership, Disclosure and Retention](https://datatracker.ietf.org/doc/draft-curtis-agentproto-cross-owner-usecases/) | draft-curtis-agentproto-cross-owner-usecases | Independent | 2026-11 |
+  | [Personal Agent Protocol (Poppy) over the Agent Transfer Protocol](https://datatracker.ietf.org/draft-hood-agentproto-poppy-over-agtp/) | draft-hood-agentproto-poppy-over-agtp | Nomotic, Inc. | 2026-11 |
+| [Model Context Protocol over the Agent Transfer Protocol](https://datatracker.ietf.org/doc/draft-hood-agentproto-mcp-over-agtp/) | draft-hood-agentproto-mcp-over-agtp | Nomotic, Inc. | 2026-11 |
 
 #### Security
 
