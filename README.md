@@ -77,6 +77,7 @@
 | [OpenA2A Agent Identity Protocol (AIP)](https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/) | draft-fane-opena2a-aip | OpenA2A | 2026-07 |
 | [The Agent Identity Authority: A Multi-Stakeholder Governance Framework for the Agent Identity Registry System](https://datatracker.ietf.org/doc/draft-drake-agent-identity-governance/) | draft-drake-agent-identity-governance | 1id.com | 2026-09 |
 | [AGTP Agent Identity Document](https://datatracker.ietf.org/doc/draft-hood-agtp-identity-document/) | draft-hood-agtp-identity-document | Nomotic, Inc. | 2026-10 |
+| [Calibration Attestation for Autonomous Agent Meshes](https://datatracker.ietf.org/doc/draft-chandra-nanda-calibration-attestation/) | draft-chandra-nanda-calibration-attestation | StellarMinds.ai | 2026-12 |
 
 #### Agent Registry and Discovery
 
@@ -204,6 +205,7 @@
 | [AGTP Identifier Chain](https://datatracker.ietf.org/doc/draft-hood-agtp-identifiers/) | draft-hood-agtp-identifiers | independent | 2026-05 |
 | [Security Considerations and Requirements for Intent-Based Requests in Agentic Systems](https://datatracker.ietf.org/doc/draft-jiang-intent-security/) | draft-jiang-intent-security | Huawei | 2026-06 |
 | [Bilateral Attestation of Cross-Organization Agent Actions](https://datatracker.ietf.org/doc/draft-mih-agent-bilateral-attestation/) | draft-mih-agent-bilateral-attestation | Action State Group, Inc. | 2026-07 |
+| [Cross-Organizational Supervision and Governance for Autonomous Agents: Supervisor Identity, Policy Compatibility, Leaderless Coordination, Self-Expiring Authority and Threshold Membership](https://datatracker.ietf.org/doc/draft-das-cross-org-agent-governance/) | draft-das-cross-org-agent-governance | Independent | 2026-12 |
 
 #### Others
 
