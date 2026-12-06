@@ -130,6 +130,7 @@
 | [DNS for AI Discovery](https://datatracker.ietf.org/doc/draft-mozleywilliams-dawn-dnsaid/) | draft-mozleywilliams-dawn-dnsaid | Infoblox, Unaffiliated, Deutsche Telekom, Amazon, GoDaddy | 2026-11 |
 | [Generalizing the DAWN MDI for All Entity Types](https://datatracker.ietf.org/doc/draft-zhangb-dawn-entity-mdi/) | draft-zhangb-dawn-entity-mdi | Pengcheng Laboratory | 2026-11 |
 | [DHCP and DHCPv6 Options for an AI Gateway URI](https://datatracker.ietf.org/doc/draft-spiriyath-dhc-ai-gateway-uri/) | draft-spiriyath-dhc-ai-gateway-uri | Nile Global, Inc. | 2026-11 |
+| [AI Resource Discovery in Context](https://datatracker.ietf.org/doc/draft-farrel-dawn-discovery-context/) | draft-farrel-dawn-discovery-context | Old Dog Consulting, Infoblox | 2026-12 |
 
 #### Protocol
 
